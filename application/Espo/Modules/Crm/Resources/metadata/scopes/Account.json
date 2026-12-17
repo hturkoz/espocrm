@@ -1,5 +1,6 @@
 {
     "entity": true,
+    "type": "Company",
     "layouts": true,
     "tab": true,
     "acl": true,

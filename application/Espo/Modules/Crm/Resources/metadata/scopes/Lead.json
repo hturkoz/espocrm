@@ -1,5 +1,6 @@
 {
     "entity": true,
+    "type": "Person",
     "layouts": true,
     "tab": true,
     "acl": true,
